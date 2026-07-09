@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+.netlify/
+*.local
+.env
+.env.*
+*.log
+uploads.jsonl
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

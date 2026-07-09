@@ -1,0 +1,19 @@
+# Local build outputs
+/Debug/
+/build/
+/%SystemDrive%/
+/rtthread.elf
+/rtthread.hex
+/rtthread.map
+/.sconsign.dblite
+/rtconfig.pyc
+*.o
+*.d
+*.pyc
+/.settings/*.rttlaunch
+
+# Local editor/cache files
+/.vscode/
+/__pycache__/
+__pycache__/
+*.local

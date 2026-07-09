@@ -1,0 +1,16 @@
+import os
+from building import *
+
+src = []
+objs = []
+cwd  = GetCurrentDir()
+CPPPATH = [
+    cwd,
+    os.path.join(cwd, '..', '..', 'ra', 'arm', 'CMSIS-NN', 'Include'),
+]
+
+src = Glob('*.c')
+
+objs = DefineGroup('Models', src, depend = [], CPPPATH = CPPPATH)
+
+Return('objs')

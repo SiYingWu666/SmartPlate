@@ -1,0 +1,16 @@
+import os
+from building import *
+
+src = []
+objs = []
+cwd  = GetCurrentDir()
+CPPPATH = [cwd]
+
+src = ['hyper_ram_test.c']
+
+if GetDepend('BSP_USING_HYPERRAM_TEST_CMD'):
+    src += ['benchmark.c']
+
+objs = DefineGroup('Drivers', src, depend = ['BSP_USING_OSPI_RAM'], CPPPATH = CPPPATH)
+
+Return('objs')

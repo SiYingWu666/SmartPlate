@@ -1,0 +1,42 @@
+# Embedded build outputs
+build/
+Debug/
+Objects/
+Listings/
+*.o
+*.d
+*.axf
+*.elf
+*.hex
+*.map
+*.lst
+*.lnp
+*.rpd
+*.sbd
+*.dep
+*.iex
+*.build_log.htm
+.sconsign.dblite
+rtconfig.pyc
+
+# Node / web
+node_modules/
+dist/
+.vite/
+.netlify/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python / runtime
+__pycache__/
+*.py[cod]
+uploads.jsonl
+*.log
+
+# Local secrets and OS files
+.env
+.env.*
+*.local
+.DS_Store
+Thumbs.db
